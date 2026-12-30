@@ -5,9 +5,11 @@
 
   <p>{{topic().question}}</p>
 
-  <button (click)="showAnswer.set(true)">Show answer</button>
-
+ 
+  
+  <button (click)="toggleAnswer()"> {{ showAnswer() ?  'Hide answer' : 'Show answer'  }}</button>
   @if(showAnswer()){
+  
     <p>{{ topic().answer }}</p>
   }
 

@@ -16,6 +16,8 @@ export class App {
     answer: "Because its callback goes to the task queue, so it only runs after the current code has finished and the microtask queue is empty."
   });
   protected readonly showAnswer = signal(false);
-
+  protected toggleAnswer() {
+    this.showAnswer.update(current => !current);
+  }
 } 
 
