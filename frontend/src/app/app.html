@@ -2,6 +2,15 @@
   <h1>Devgym</h1>
   <h2>{{ topic().title }}</h2>
   <p>{{topic().explanation}}</p>
+
+  <p>{{topic().question}}</p>
+
+  <button (click)="showAnswer.set(true)">Show answer</button>
+
+  @if(showAnswer()){
+    <p>{{ topic().answer }}</p>
+  }
+
 </main>
 
 <router-outlet />
