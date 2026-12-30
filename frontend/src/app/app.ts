@@ -17,11 +17,11 @@ export class App {
       {
         id: 1,
         question: "Why doesn't a setTimeout of 0 run immediately?",
-        answer: 'Because its callback goes to the task queue, so it only runs after the current code has finished and the microtask queue is empty.', // your answer from before
+        answer: 'Because its callback goes to the task queue, so it only runs after the current code has finished and the microtask queue is empty.', 
       },
       {
         id: 2,
-        question: 'What does the user see if your code keeps the thread busy for 5 seconds and why?', // a new one, written by you
+        question: 'What does the user see if your code keeps the thread busy for 5 seconds and why?', 
         answer: "The page looks frozen. JavaScript has only one thread, so while it's busy the browser can't update the screen or react to clicks.",
       },
     ]
