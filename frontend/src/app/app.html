@@ -3,15 +3,9 @@
   <h2>{{ topic().title }}</h2>
   <p>{{topic().explanation}}</p>
 
-  <p>{{topic().question}}</p>
+  <app-question-card [question]="topic().question" [answer]="topic().answer" />
 
- 
-  
-  <button (click)="toggleAnswer()"> {{ showAnswer() ?  'Hide answer' : 'Show answer'  }}</button>
-  @if(showAnswer()){
-  
-    <p>{{ topic().answer }}</p>
-  }
+  <app-question-card [question]="topic().question" [answer]="topic().answer" />
 
 </main>
 
