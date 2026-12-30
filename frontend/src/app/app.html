@@ -1,14 +1,7 @@
 <main>
   <h1>Devgym</h1>
-  <h2>{{ topic().title }}</h2>
-  <p>{{topic().explanation}}</p>
-
-
-  @for (item of topic().questions; track item.id) {
-    <app-question-card [question]="item.question" [answer]="item.answer" />
-  }
   
 
-</main>
-
 <router-outlet />
+
+</main>
