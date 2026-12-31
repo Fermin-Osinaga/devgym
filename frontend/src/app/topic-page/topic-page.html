@@ -1,8 +1,13 @@
-<h2>{{ topic().title }}</h2>
-  <p>{{topic().explanation}}</p>
+@if (topic(); as current){
+<h2>{{ current.title }}</h2>
+
+<p>{{current.explanation}}</p>
+
+@for (item of current.questions; track item.id) {
+<app-question-card [question]="item.question" [answer]="item.answer" />
+}
 
 
-  @for (item of topic().questions; track item.id) {
-    <app-question-card [question]="item.question" [answer]="item.answer" />
-  }
-  
+}@else {
+<p>Topic not found.</p>
+}
