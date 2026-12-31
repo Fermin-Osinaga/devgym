@@ -5,7 +5,7 @@
     <textarea [(ngModel)]="userAnswer"></textarea>
   </label>
 
-  <button (click)="toggleAnswer()" [disabled]="!showAnswer() && userAnswer().trim() === ''" > {{ showAnswer() ?  'Hide answer' : 'Show answer'  }}</button>
+  <button (click)="toggleAnswer()" [disabled]="!showAnwser() && userAnswer().trim() === ''" > {{ showAnswer() ?  'Hide answer' : 'Show answer'  }}</button>
 
   @if(showAnswer()){
     <p>{{ answer() }}</p>
