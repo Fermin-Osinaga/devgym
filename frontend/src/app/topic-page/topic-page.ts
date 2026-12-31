@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, computed, inject } from '@angular/core';
 import { TopicStore } from '../topic-store';
 import { QuestionCard } from '../question-card/question-card';
 @Component({
@@ -9,5 +9,5 @@ import { QuestionCard } from '../question-card/question-card';
 })
 export class TopicPage {
   private readonly store = inject(TopicStore);
-  protected readonly topic = this.store.topic;
+  protected readonly topic = computed(() => this.store.topics()[0]);
 }
